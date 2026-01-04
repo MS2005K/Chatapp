@@ -1,0 +1,3 @@
+echo [build] > netlify.toml
+echo   publish = "." >> netlify.toml
+echo   command = "echo 'Building ChatSphere...'" >> netlify.toml
